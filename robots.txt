@@ -1,0 +1,7 @@
+User-agent: *
+
+Disallow: 
+
+
+
+Sitemap: https://jijipage1.github.io/sitemap.xml
