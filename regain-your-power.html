@@ -86,7 +86,7 @@ html {
 <!-- Sidebar (hidden by default) -->
 <nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left w3-white" style="display:none;z-index:2;width:40%;min-width:300px" id="mySidebar">
   <a href="javascript:void(0)" onclick="w3_close()"
-  class="w3-bar-item w3-button"><small>Close</small></a> <br />
+  class="w3-bar-item w3-button" title="Close"><small>☰</small></a> <br />
    <a href="index.html" onclick="w3_close()" class="w3-bar-item w3-button"><small>Home</small></a>
   <a href="#" onclick="w3_close()" class="w3-bar-item w3-button"><small>Book</small></a>
   <a href="#" onclick="w3_close()" class="w3-bar-item w3-button"><small>Shop</small></a>
@@ -110,7 +110,8 @@ html {
 <!-- !PAGE CONTENT! -->
 <div class="w3-main w3-content w3-padding" style="max-width:900px;margin-top:100px">
 
-
+<span style="float:right; color:lightgray; " ><i>Last updated: April 29, 2025 </i></span> 
+	
   <!-- Book Section -->
   <div class="w3-row w3-padding-64" id="book">
     <div class="w3-col m6 w3-padding-large ">
@@ -168,7 +169,7 @@ To purchase, please <a href="mailto:ji_3@outlook.com" target="_blank" rel="exter
   
 
 
-
+<div id="google_translate_element" style="float:right;" ></div> <br />
 
  <div class="w3-padding-32 w3-panel w3-center w3-opacity" style="padding:128px 16px; ">
     <div class="w3-bar w3-border-white">
@@ -340,6 +341,44 @@ shareBtn.addEventListener("click", async () => {
   }
 });
     </script>
+
+
+<script type="text/javascript">
+
+function googleTranslateElementInit() {
+
+ new google.translate.TranslateElement({pageLanguage: 'en',  }, 'google_translate_element');
+
+        }
+
+</script>
+
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+iframe.skiptranslate {
+    visibility: hidden !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+body {
+    top: 0px !important;
+}
+.goog-te-gadget img {
+      display: none;
+    }
+
+   
+    .goog-te-combo {
+      background: transparent;
+      padding: 0px;
+      border-radius: 0px;
+     border-color: lightgray;
+     color: gray;
+    }
+</style>
+	
 
 
 </body>
