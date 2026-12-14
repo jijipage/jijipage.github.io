@@ -4,4 +4,4 @@ Disallow:
 
 
 
-Sitemap: https://jijipage1.github.io/sitemap.xml
+Sitemap: https://jijipage.github.io/sitemap.xml
