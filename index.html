@@ -76,7 +76,7 @@ html {
   scroll-behavior: smooth;
 }
 </style>
-
+<link  rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
 	
 </head>
 
@@ -104,7 +104,16 @@ html {
     <div class="w3-center w3-padding-16" style="margin-top:15px" translate="no">Jiji </div>
   </div>
 </div>
-  
+
+	<div style="display:none">
+<a href="1/ebook-1.png" data-fancybox="preview" data-caption="Regain your power" title="ebook">1,</a>
+<a href="1/ebook-2.png" data-fancybox="preview" data-caption="Scaling Revenue & Roas" title="ebook">2,</a>
+<a href="1/ebook-3.png" data-fancybox="preview" data-caption="The exit plan" title="ebook">3,</a>
+<a href="1/ebook-4.png" data-fancybox="preview" data-caption="The low-risk passive income guide" title="ebook">4,</a>
+<a href="1/ebook-5.png" data-fancybox="preview" data-caption="Mom, tell me the story of your life" title="ebook">5,</a>
+<a href="1/ebook-6.png" data-fancybox="preview" data-caption="Dad, tell me the story of your life" title="ebook">6,</a>
+</div>
+	
 <!-- !PAGE CONTENT! -->
 <div class="w3-main w3-content w3-padding" style="max-width:1200px;margin-top:100px">
 
@@ -117,18 +126,18 @@ html {
       <p>150€ <br /> <b> Regain your power </b> </p>
       
     </div>
- <div class="w3-quarter">
-      <a href="#" title="ebook"/><img src="./1/ebook-2.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
+<div class="w3-quarter">
+      <a href="#preview-2" title="ebook"/><img src="./1/ebook-2.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
       <p>150€ <br /> <b> Scaling Revenue & Roas </b> </p>
       
     </div>
 	   <div class="w3-quarter">
-      <a href="#" title="ebook"/><img src="./1/ebook-3.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
+      <a href="#preview-3" title="ebook"/><img src="./1/ebook-3.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
       <p>150€ <br /> <b> The exit plan </b> </p>
       
     </div>
 	   <div class="w3-quarter">
-      <a href="#" title="ebook"/><img src="./1/ebook-4.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
+      <a href="#preview-4" title="ebook"/><img src="./1/ebook-4.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
       <p>150€ <br /> <b> The low-risk passive income guide </b> </p>
       
     </div>
@@ -137,12 +146,12 @@ html {
 	 <!-- Second Photo Grid-->
   <div class="w3-row-padding w3-padding-16 w3-center">
     <div class="w3-quarter">
-      <a href="#" title="ebook"/><img src="./1/ebook-5.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
+      <a href="#preview-5" title="ebook"/><img src="./1/ebook-5.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
       <p>150€ <br /> <b> Mom, tell me the story of your life </b> </p>
       
     </div>
  <div class="w3-quarter">
-      <a href="#" title="ebook"/><img src="./1/ebook-6.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
+      <a href="#preview-6" title="ebook"/><img src="./1/ebook-6.png" alt="book" style="width:100%; filter: drop-shadow(8px 8px 10px gray);" ></a>
       <p>150€ <br /> <b> Dad, tell me the story of your life </b> </p>
       
     </div>
@@ -199,6 +208,12 @@ function w3_close() {
 </script>
 
 	
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script>
+      Fancybox.bind('[data-fancybox="preview"]', {
+      
+      });    
+    </script>	
 
 <!-- Back to Top Button -->
 
